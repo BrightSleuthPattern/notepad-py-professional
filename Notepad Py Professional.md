@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/bdCIayPumcCWPsHmY">
+  <a href="https://share.google/Ddutm7gZmu0sRVuuT">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ Most Python editor tutorials stop at a basic text area. **This guide goes far be
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/bdCIayPumcCWPsHmY">
+  <a href="https://share.google/Ddutm7gZmu0sRVuuT">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -237,7 +237,7 @@ Regular updates by the community.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/bdCIayPumcCWPsHmY">
+  <a href="https://share.google/Ddutm7gZmu0sRVuuT">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
